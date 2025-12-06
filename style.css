@@ -1,0 +1,17 @@
+#text{
+    width: 100px;
+    height: 100px;
+}
+
+
+form{
+    display: flex;
+    align-items: center;
+}
+
+img{
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+
+}
